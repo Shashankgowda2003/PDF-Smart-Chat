@@ -1,0 +1,5 @@
+gradio
+llama-index
+pypdf
+llama-index-llms-openai
+python-dotenv
